@@ -12,7 +12,7 @@ import '../widgets/animated_hearts_background.dart';
 import '../widgets/custom_analog_clock_widget.dart';
 import '../widgets/notification_simulation_widget.dart';
 import 'hidden_apps_screen.dart';
-import 'memory_timeline_screen.dart';
+
 import 'love_app_drawer.dart';
 import 'settings_screen.dart';
 import '../widgets/gesture_drawing_detector.dart';
@@ -139,17 +139,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen>
                   });
                 }
               },
-              onHorizontalDragEnd: (details) {
-                if (details.primaryVelocity != null &&
-                    details.primaryVelocity! > 0) {
-                  Navigator.push(
-                    context,
-                    MaterialPageRoute(
-                      builder: (context) => const MemoryTimelineScreen(),
-                    ),
-                  );
-                }
-              },
+
               onDoubleTap: () {
                 Navigator.push(
                   context,
